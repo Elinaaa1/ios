@@ -1,0 +1,6 @@
+// MARK: - SEKCJA WYDATKOW
+
+EventExpensesSection(
+    meeting: meeting,
+    showingExpenseForm: $showingExpenseForm
+)
