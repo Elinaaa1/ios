@@ -1,0 +1,871 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+		00FA7593301831744AB8A3C8 = {
+			isa = PBXBuildFile;
+			fileRef = E6E66104BAFF20D3F9BB9EAD;
+		};
+		8B696C6B1E0B01AC3F2BE8ED = {
+			isa = PBXBuildFile;
+			fileRef = 7FEA09CFC52BA5CE8DAEB6BF;
+		};
+		5F6D7165BBFBF3E4851374D5 = {
+			isa = PBXBuildFile;
+			fileRef = 4DBAF7F17E186443398166B4;
+		};
+		4B1C6729D90754BF5ADB61A5 = {
+			isa = PBXBuildFile;
+			fileRef = 050E747DEBF0C2F317781BBD;
+		};
+		A9A5C4AE7057F0658DA6D26D = {
+			isa = PBXBuildFile;
+			fileRef = D68A0DF2C97A85EA5A7FC09A;
+		};
+		4177750970A8A68C689F8560 = {
+			isa = PBXBuildFile;
+			fileRef = 7146D5144382CAE11CB498A6;
+		};
+		EDC84B1138F356F146F2555E = {
+			isa = PBXBuildFile;
+			fileRef = B76E7622D1A030B48824DA31;
+		};
+		446BBEF1B4BE73A5B9952FEC = {
+			isa = PBXBuildFile;
+			fileRef = 0CE151B3534635BAEAEC203E;
+		};
+		BB3FE3BCD085617FC6974190 = {
+			isa = PBXBuildFile;
+			fileRef = ED4997E8100697B350C66798;
+		};
+		E5321E8FB461664C912339D6 = {
+			isa = PBXBuildFile;
+			fileRef = DAEB24120A92B38C8ED24674;
+		};
+		CB95D6FB066238E64DB86A99 = {
+			isa = PBXBuildFile;
+			fileRef = 7C233AF8D5ABBB6F87160B73;
+		};
+		4817E74A371C36414CBB9047 = {
+			isa = PBXBuildFile;
+			fileRef = 89441DE7B26F24E3B90D89D9;
+		};
+		FA3EE02F3B78F06F96B633A4 = {
+			isa = PBXBuildFile;
+			fileRef = 166882A5B04B6F5FB2ADCD96;
+		};
+		BBAB8D12D7A92DF8A8B616C2 = {
+			isa = PBXBuildFile;
+			fileRef = 47E6E69872C007C06EBA1C2B;
+		};
+		AF0E3F3F713BD62334736585 = {
+			isa = PBXBuildFile;
+			fileRef = F1128F901BD2C0EFB24A7AB3;
+		};
+		384BB4FCA5FABD2674D71B01 = {
+			isa = PBXBuildFile;
+			fileRef = 2608DBDEDE2A2B373D7D716A;
+		};
+		84BA7DB0F5A722B8C8B01D52 = {
+			isa = PBXBuildFile;
+			fileRef = 65960FB552D4DF97F6D66DAA;
+		};
+		E3AA6D317F9B85193B69C788 = {
+			isa = PBXBuildFile;
+			fileRef = 6AAB45471C5445E9D99A1C50;
+		};
+		B2799ED07CF1CCFE445F2DB6 = {
+			isa = PBXBuildFile;
+			fileRef = A2D49CB9796C811554E6B212;
+		};
+		9FCA5CAC5ED3BC431EC840F9 = {
+			isa = PBXBuildFile;
+			fileRef = AF7055DC08DD9E30C2CCA25F;
+		};
+		8828ABEA0D1EC1F7DD84AB06 = {
+			isa = PBXBuildFile;
+			fileRef = EBD7A4AB30B705D1D7607545;
+		};
+		9B1646E2389BA0AB8B009210 = {
+			isa = PBXBuildFile;
+			fileRef = 0E507AC9B7180EB864D232AF;
+		};
+		B52C45277914B23F8CDD2A6C = {
+			isa = PBXBuildFile;
+			fileRef = CEDF834449AF044F0DD233A7;
+		};
+		E117280CA967F40ACACA0921 = {
+			isa = PBXBuildFile;
+			fileRef = 6475F65F4FB9303FEF605BC7;
+		};
+		01DF0CD278CA0EA6C7BA59B7 = {
+			isa = PBXBuildFile;
+			fileRef = 67B3A555B1766C115E67E239;
+		};
+		A1DC81E1108FCE716F78A6F5 = {
+			isa = PBXBuildFile;
+			fileRef = 80A6F4A20819435253CFEE10;
+		};
+		2468239E3CA7A806D13DB244 = {
+			isa = PBXBuildFile;
+			fileRef = 012A04CB55BE2F58D9CA95E8;
+		};
+		88BBDA8AE937A0D1D44D666B = {
+			isa = PBXBuildFile;
+			fileRef = 1978DCA82016B1CA8F72F7AF;
+		};
+		B33527E68B1FC584FECD278B = {
+			isa = PBXBuildFile;
+			fileRef = 6AD653B3945235EC0527BAE8;
+		};
+		A44C8B4FFDE8E7FADF1D290A = {
+			isa = PBXBuildFile;
+			fileRef = 01F205856513C55E1FDB7D00;
+		};
+		02CAD09B68ECB2E6ED70C13D = {
+			isa = PBXBuildFile;
+			fileRef = EE77811703D3028B48C553F2;
+		};
+		E2595EEBF6E82EA5FC9F8331 = {
+			isa = PBXBuildFile;
+			fileRef = 8AEF48E36C87F674EE7C14B9;
+		};
+		B271FB67D76556DB875BEBCC = {
+			isa = PBXBuildFile;
+			fileRef = 4FA6E3C0EBE5C2AE45F00414;
+		};
+		7DCF5A18FCE813E9DB98A8B6 = {
+			isa = PBXBuildFile;
+			fileRef = 400CD4B6FE454F19608E8E06;
+		};
+		BA3077C4C1F11794E2B02C24 = {
+			isa = PBXBuildFile;
+			fileRef = 35FEB913DAAAC0B04805490B;
+		};
+		AAFFA38A44C3D94998D02DE8 = {
+			isa = PBXBuildFile;
+			fileRef = 0B595C2C82CC14641EFCFB91;
+		};
+		F9C7F002AF30FA4BD8CE0631 = {
+			isa = PBXBuildFile;
+			fileRef = F2911EF9C0524BDDFA9DB92C;
+		};
+		51FF9D14856698EEDA99AD73 = {
+			isa = PBXBuildFile;
+			fileRef = D361F753FAD2E42069722009;
+		};
+		62F491D6780183811F0EB92A = {
+			isa = PBXBuildFile;
+			fileRef = A133AF6685539C9E345B779D;
+		};
+		B6D92FD0ECE25790EF691ED4 = {
+			isa = PBXBuildFile;
+			fileRef = CA29848050071155E7663EB3;
+		};
+		E7FA5A941366D94C04EA43FE = {
+			isa = PBXBuildFile;
+			fileRef = A777BE5E0A53605CCEB65AD2;
+		};
+		80F3B64414A2668D0425BA66 = {
+			isa = PBXBuildFile;
+			fileRef = A361819434B0DA614855BDE0;
+		};
+		8AC433021B63FCE110AA56D9 = {
+			isa = PBXBuildFile;
+			fileRef = A93128638F3117A2FCE2F6F4;
+		};
+		6413AEF1240A21518B9B2E3D = {
+			isa = PBXBuildFile;
+			fileRef = 74A756B2CD875C5317D91A8C;
+		};
+		A0B1C2D3E4F5061728394051 = {
+			isa = PBXGroup;
+			children = (
+				E6E66104BAFF20D3F9BB9EAD /* DSInfoCard.swift */,
+				7FEA09CFC52BA5CE8DAEB6BF /* DSStatRow.swift */,
+				4DBAF7F17E186443398166B4 /* EmptyStateView.swift */,
+				050E747DEBF0C2F317781BBD /* ExpenseSummaryCard.swift */,
+				D68A0DF2C97A85EA5A7FC09A /* VotingResultBar.swift */,
+				7146D5144382CAE11CB498A6 /* SlayToast.swift */,
+			);
+			path = "Components";
+			sourceTree = "<group>";
+		};
+		A0B1C2D3E4F5061728394052 = {
+			isa = PBXGroup;
+			children = (
+				B76E7622D1A030B48824DA31 /* ToastMessage.swift */,
+				0CE151B3534635BAEAEC203E /* ToastManager.swift */,
+			);
+			path = "Feedback";
+			sourceTree = "<group>";
+		};
+		A0B1C2D3E4F5061728394053 = {
+			isa = PBXGroup;
+			children = (
+				ED4997E8100697B350C66798 /* DesignSystemShowcase.swift */,
+			);
+			path = "Showcase";
+			sourceTree = "<group>";
+		};
+		3B6177399D78D139300158F5 = {
+			isa = PBXGroup;
+			path = "MeetUp";
+			children = (
+				9DD18595A18BC22A131C78D6 /* App */,
+				C45C95CF30215363173766F6 /* Core */,
+				8235F541935786BA6C5047B0 /* Features */,
+			);
+			sourceTree = "<group>";
+		};
+		9DD18595A18BC22A131C78D6 = {
+			isa = PBXGroup;
+			children = (
+				DAEB24120A92B38C8ED24674 /* ContentView.swift */,
+				7C233AF8D5ABBB6F87160B73 /* MeetUpApp.swift */,
+			);
+			sourceTree = "<group>";
+			path = "App";
+		};
+		C45C95CF30215363173766F6 = {
+			isa = PBXGroup;
+			children = (
+				257FFE2AD0BF15CD07B9FFB0 /* Storage */,
+			);
+			sourceTree = "<group>";
+			path = "Core";
+		};
+		8235F541935786BA6C5047B0 = {
+			isa = PBXGroup;
+			children = (
+				355D5A37B07871F8C8296773 /* Calendar */,
+				B76670B3C78536188009254F /* Events */,
+				21156159DA00A754A46BDA96 /* Expenses */,
+				4DC9C23CD90A096FB556BFBF /* Friends */,
+				7581301883961180229D36D8 /* Home */,
+				CFAC3D6585EE90EF1819858B /* Profile */,
+				5DE4ABDD5F41DCDB97DFCC54 /* Reminders */,
+				493D23ACA6EA1AE8439ED1EE /* Tasks */,
+				A851A742C0EC3A05E514C448 /* Voting */,
+			);
+			sourceTree = "<group>";
+			path = "Features";
+		};
+		3B64870201667D721D8F5CA5 = {
+			isa = PBXGroup;
+			children = (
+				89441DE7B26F24E3B90D89D9 /* AppTheme.swift */,
+				A0B1C2D3E4F5061728394051 /* Components */,
+				A0B1C2D3E4F5061728394052 /* Feedback */,
+				A0B1C2D3E4F5061728394053 /* Showcase */,
+			);
+			sourceTree = "<group>";
+			path = "DesignSystem";
+		};
+		257FFE2AD0BF15CD07B9FFB0 = {
+			isa = PBXGroup;
+			children = (
+				166882A5B04B6F5FB2ADCD96 /* EventStore.swift */,
+			);
+			sourceTree = "<group>";
+			path = "Storage";
+		};
+		355D5A37B07871F8C8296773 = {
+			isa = PBXGroup;
+			children = (
+				47E6E69872C007C06EBA1C2B /* CalendarView.swift */,
+				F1128F901BD2C0EFB24A7AB3 /* CalendarViewModel.swift */,
+			);
+			sourceTree = "<group>";
+			path = "Calendar";
+		};
+		B76670B3C78536188009254F = {
+			isa = PBXGroup;
+			children = (
+				907F84ECD011947BBB481EFC /* Components */,
+				65960FB552D4DF97F6D66DAA /* EventEditorViewModel.swift */,
+				6AAB45471C5445E9D99A1C50 /* EventsFilter.swift */,
+				B4C2FB4670B93D2BB228008F /* Models */,
+				A727E2430A5BA42E16C1389E /* Views */,
+			);
+			sourceTree = "<group>";
+			path = "Events";
+		};
+		21156159DA00A754A46BDA96 = {
+			isa = PBXGroup;
+			children = (
+				6475F65F4FB9303FEF605BC7 /* EventExpensesSection.swift */,
+				67B3A555B1766C115E67E239 /* ExpenseCalculator.swift */,
+				80A6F4A20819435253CFEE10 /* ExpenseEditorView.swift */,
+				012A04CB55BE2F58D9CA95E8 /* ExpenseEditorViewModel.swift */,
+				1978DCA82016B1CA8F72F7AF /* MeetingExpense.swift */,
+			);
+			sourceTree = "<group>";
+			path = "Expenses";
+		};
+		4DC9C23CD90A096FB556BFBF = {
+			isa = PBXGroup;
+			children = (
+				6AD653B3945235EC0527BAE8 /* FriendsView.swift */,
+			);
+			sourceTree = "<group>";
+			path = "Friends";
+		};
+		7581301883961180229D36D8 = {
+			isa = PBXGroup;
+			children = (
+				01F205856513C55E1FDB7D00 /* HomeView.swift */,
+			);
+			sourceTree = "<group>";
+			path = "Home";
+		};
+		CFAC3D6585EE90EF1819858B = {
+			isa = PBXGroup;
+			children = (
+				EE77811703D3028B48C553F2 /* ProfileStatistics.swift */,
+				8AEF48E36C87F674EE7C14B9 /* ProfileView.swift */,
+			);
+			sourceTree = "<group>";
+			path = "Profile";
+		};
+		5DE4ABDD5F41DCDB97DFCC54 = {
+			isa = PBXGroup;
+			children = (
+				4FA6E3C0EBE5C2AE45F00414 /* ReminderOption.swift */,
+				400CD4B6FE454F19608E8E06 /* ReminderService.swift */,
+				35FEB913DAAAC0B04805490B /* ReminderSettingsView.swift */,
+			);
+			sourceTree = "<group>";
+			path = "Reminders";
+		};
+		493D23ACA6EA1AE8439ED1EE = {
+			isa = PBXGroup;
+			children = (
+				0B595C2C82CC14641EFCFB91 /* EventTasksSection.swift */,
+				F2911EF9C0524BDDFA9DB92C /* MeetingTask.swift */,
+				D361F753FAD2E42069722009 /* TaskService.swift */,
+			);
+			sourceTree = "<group>";
+			path = "Tasks";
+		};
+		A851A742C0EC3A05E514C448 = {
+			isa = PBXGroup;
+			children = (
+				A133AF6685539C9E345B779D /* EventPollsSection.swift */,
+				CA29848050071155E7663EB3 /* MeetingPoll.swift */,
+				A777BE5E0A53605CCEB65AD2 /* PollDetailView.swift */,
+				A361819434B0DA614855BDE0 /* PollEditorView.swift */,
+				A93128638F3117A2FCE2F6F4 /* PollEditorViewModel.swift */,
+				74A756B2CD875C5317D91A8C /* VotingService.swift */,
+			);
+			sourceTree = "<group>";
+			path = "Voting";
+		};
+		907F84ECD011947BBB481EFC = {
+			isa = PBXGroup;
+			children = (
+				2608DBDEDE2A2B373D7D716A /* EventCard.swift */,
+			);
+			sourceTree = "<group>";
+			path = "Components";
+		};
+		B4C2FB4670B93D2BB228008F = {
+			isa = PBXGroup;
+			children = (
+				A2D49CB9796C811554E6B212 /* EventStatus.swift */,
+				AF7055DC08DD9E30C2CCA25F /* Meeting.swift */,
+			);
+			sourceTree = "<group>";
+			path = "Models";
+		};
+		A727E2430A5BA42E16C1389E = {
+			isa = PBXGroup;
+			children = (
+				EBD7A4AB30B705D1D7607545 /* EventDetailView.swift */,
+				0E507AC9B7180EB864D232AF /* EventEditorView.swift */,
+				CEDF834449AF044F0DD233A7 /* EventsView.swift */,
+			);
+			sourceTree = "<group>";
+			path = "Views";
+		};
+		E6E66104BAFF20D3F9BB9EAD = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = "DSInfoCard.swift";
+			sourceTree = "<group>";
+		};
+		7FEA09CFC52BA5CE8DAEB6BF = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = "DSStatRow.swift";
+			sourceTree = "<group>";
+		};
+		4DBAF7F17E186443398166B4 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = "EmptyStateView.swift";
+			sourceTree = "<group>";
+		};
+		050E747DEBF0C2F317781BBD = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = "ExpenseSummaryCard.swift";
+			sourceTree = "<group>";
+		};
+		D68A0DF2C97A85EA5A7FC09A = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = "VotingResultBar.swift";
+			sourceTree = "<group>";
+		};
+		7146D5144382CAE11CB498A6 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = "SlayToast.swift";
+			sourceTree = "<group>";
+		};
+		B76E7622D1A030B48824DA31 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = "ToastMessage.swift";
+			sourceTree = "<group>";
+		};
+		0CE151B3534635BAEAEC203E = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = "ToastManager.swift";
+			sourceTree = "<group>";
+		};
+		ED4997E8100697B350C66798 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = "DesignSystemShowcase.swift";
+			sourceTree = "<group>";
+		};
+		DAEB24120A92B38C8ED24674 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = "ContentView.swift";
+			sourceTree = "<group>";
+		};
+		7C233AF8D5ABBB6F87160B73 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = "MeetUpApp.swift";
+			sourceTree = "<group>";
+		};
+		89441DE7B26F24E3B90D89D9 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = "AppTheme.swift";
+			sourceTree = "<group>";
+		};
+		166882A5B04B6F5FB2ADCD96 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = "EventStore.swift";
+			sourceTree = "<group>";
+		};
+		47E6E69872C007C06EBA1C2B = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = "CalendarView.swift";
+			sourceTree = "<group>";
+		};
+		F1128F901BD2C0EFB24A7AB3 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = "CalendarViewModel.swift";
+			sourceTree = "<group>";
+		};
+		2608DBDEDE2A2B373D7D716A = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = "EventCard.swift";
+			sourceTree = "<group>";
+		};
+		65960FB552D4DF97F6D66DAA = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = "EventEditorViewModel.swift";
+			sourceTree = "<group>";
+		};
+		6AAB45471C5445E9D99A1C50 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = "EventsFilter.swift";
+			sourceTree = "<group>";
+		};
+		A2D49CB9796C811554E6B212 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = "EventStatus.swift";
+			sourceTree = "<group>";
+		};
+		AF7055DC08DD9E30C2CCA25F = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = "Meeting.swift";
+			sourceTree = "<group>";
+		};
+		EBD7A4AB30B705D1D7607545 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = "EventDetailView.swift";
+			sourceTree = "<group>";
+		};
+		0E507AC9B7180EB864D232AF = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = "EventEditorView.swift";
+			sourceTree = "<group>";
+		};
+		CEDF834449AF044F0DD233A7 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = "EventsView.swift";
+			sourceTree = "<group>";
+		};
+		6475F65F4FB9303FEF605BC7 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = "EventExpensesSection.swift";
+			sourceTree = "<group>";
+		};
+		67B3A555B1766C115E67E239 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = "ExpenseCalculator.swift";
+			sourceTree = "<group>";
+		};
+		80A6F4A20819435253CFEE10 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = "ExpenseEditorView.swift";
+			sourceTree = "<group>";
+		};
+		012A04CB55BE2F58D9CA95E8 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = "ExpenseEditorViewModel.swift";
+			sourceTree = "<group>";
+		};
+		1978DCA82016B1CA8F72F7AF = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = "MeetingExpense.swift";
+			sourceTree = "<group>";
+		};
+		6AD653B3945235EC0527BAE8 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = "FriendsView.swift";
+			sourceTree = "<group>";
+		};
+		01F205856513C55E1FDB7D00 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = "HomeView.swift";
+			sourceTree = "<group>";
+		};
+		EE77811703D3028B48C553F2 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = "ProfileStatistics.swift";
+			sourceTree = "<group>";
+		};
+		8AEF48E36C87F674EE7C14B9 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = "ProfileView.swift";
+			sourceTree = "<group>";
+		};
+		4FA6E3C0EBE5C2AE45F00414 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = "ReminderOption.swift";
+			sourceTree = "<group>";
+		};
+		400CD4B6FE454F19608E8E06 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = "ReminderService.swift";
+			sourceTree = "<group>";
+		};
+		35FEB913DAAAC0B04805490B = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = "ReminderSettingsView.swift";
+			sourceTree = "<group>";
+		};
+		0B595C2C82CC14641EFCFB91 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = "EventTasksSection.swift";
+			sourceTree = "<group>";
+		};
+		F2911EF9C0524BDDFA9DB92C = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = "MeetingTask.swift";
+			sourceTree = "<group>";
+		};
+		D361F753FAD2E42069722009 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = "TaskService.swift";
+			sourceTree = "<group>";
+		};
+		A133AF6685539C9E345B779D = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = "EventPollsSection.swift";
+			sourceTree = "<group>";
+		};
+		CA29848050071155E7663EB3 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = "MeetingPoll.swift";
+			sourceTree = "<group>";
+		};
+		A777BE5E0A53605CCEB65AD2 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = "PollDetailView.swift";
+			sourceTree = "<group>";
+		};
+		A361819434B0DA614855BDE0 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = "PollEditorView.swift";
+			sourceTree = "<group>";
+		};
+		A93128638F3117A2FCE2F6F4 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = "PollEditorViewModel.swift";
+			sourceTree = "<group>";
+		};
+		74A756B2CD875C5317D91A8C = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = "VotingService.swift";
+			sourceTree = "<group>";
+		};
+		67134266A26B91AD8CD80334 = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.application;
+			includeInIndex = 0;
+			path = "MeetUp.app";
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		3BD2F0C4A49BF8ABB4A40425 = {
+			isa = PBXGroup;
+			children = (
+				67134266A26B91AD8CD80334 /* MeetUp.app */,
+			);
+			name = "Products";
+			sourceTree = "<group>";
+		};
+		FFD805D82922F48C9DDC3DD6 = {
+			isa = PBXGroup;
+			children = (
+				3B6177399D78D139300158F5 /* MeetUp */,
+				3BD2F0C4A49BF8ABB4A40425 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		391E5121961FF85F7C8729FE = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E5321E8FB461664C912339D6 /* ContentView.swift */,
+				CB95D6FB066238E64DB86A99 /* MeetUpApp.swift */,
+				4817E74A371C36414CBB9047 /* AppTheme.swift */,
+				FA3EE02F3B78F06F96B633A4 /* EventStore.swift */,
+				BBAB8D12D7A92DF8A8B616C2 /* CalendarView.swift */,
+				AF0E3F3F713BD62334736585 /* CalendarViewModel.swift */,
+				384BB4FCA5FABD2674D71B01 /* EventCard.swift */,
+				84BA7DB0F5A722B8C8B01D52 /* EventEditorViewModel.swift */,
+				E3AA6D317F9B85193B69C788 /* EventsFilter.swift */,
+				B2799ED07CF1CCFE445F2DB6 /* EventStatus.swift */,
+				9FCA5CAC5ED3BC431EC840F9 /* Meeting.swift */,
+				8828ABEA0D1EC1F7DD84AB06 /* EventDetailView.swift */,
+				9B1646E2389BA0AB8B009210 /* EventEditorView.swift */,
+				B52C45277914B23F8CDD2A6C /* EventsView.swift */,
+				E117280CA967F40ACACA0921 /* EventExpensesSection.swift */,
+				01DF0CD278CA0EA6C7BA59B7 /* ExpenseCalculator.swift */,
+				A1DC81E1108FCE716F78A6F5 /* ExpenseEditorView.swift */,
+				2468239E3CA7A806D13DB244 /* ExpenseEditorViewModel.swift */,
+				88BBDA8AE937A0D1D44D666B /* MeetingExpense.swift */,
+				B33527E68B1FC584FECD278B /* FriendsView.swift */,
+				A44C8B4FFDE8E7FADF1D290A /* HomeView.swift */,
+				02CAD09B68ECB2E6ED70C13D /* ProfileStatistics.swift */,
+				E2595EEBF6E82EA5FC9F8331 /* ProfileView.swift */,
+				B271FB67D76556DB875BEBCC /* ReminderOption.swift */,
+				7DCF5A18FCE813E9DB98A8B6 /* ReminderService.swift */,
+				BA3077C4C1F11794E2B02C24 /* ReminderSettingsView.swift */,
+				AAFFA38A44C3D94998D02DE8 /* EventTasksSection.swift */,
+				F9C7F002AF30FA4BD8CE0631 /* MeetingTask.swift */,
+				51FF9D14856698EEDA99AD73 /* TaskService.swift */,
+				62F491D6780183811F0EB92A /* EventPollsSection.swift */,
+				B6D92FD0ECE25790EF691ED4 /* MeetingPoll.swift */,
+				E7FA5A941366D94C04EA43FE /* PollDetailView.swift */,
+				80F3B64414A2668D0425BA66 /* PollEditorView.swift */,
+				8AC433021B63FCE110AA56D9 /* PollEditorViewModel.swift */,
+				6413AEF1240A21518B9B2E3D /* VotingService.swift */,
+				00FA7593301831744AB8A3C8 /* DSInfoCard.swift */,
+				8B696C6B1E0B01AC3F2BE8ED /* DSStatRow.swift */,
+				5F6D7165BBFBF3E4851374D5 /* EmptyStateView.swift */,
+				4B1C6729D90754BF5ADB61A5 /* ExpenseSummaryCard.swift */,
+				A9A5C4AE7057F0658DA6D26D /* VotingResultBar.swift */,
+				4177750970A8A68C689F8560 /* SlayToast.swift */,
+				EDC84B1138F356F146F2555E /* ToastMessage.swift */,
+				446BBEF1B4BE73A5B9952FEC /* ToastManager.swift */,
+				BB3FE3BCD085617FC6974190 /* DesignSystemShowcase.swift */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		559CAF9F2EE382C08C5CEADA = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EC65B5568CE6222A3F006F78 = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		902FAC8C165607356FD5008D = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3059456E76553A22E57834E2;
+			buildPhases = (
+				391E5121961FF85F7C8729FE /* Sources */,
+				EC65B5568CE6222A3F006F78 /* Frameworks */,
+				559CAF9F2EE382C08C5CEADA /* Resources */,
+			);
+			buildRules = ();
+			dependencies = ();
+			name = "MeetUp";
+			productName = "MeetUp";
+			productReference = 67134266A26B91AD8CD80334;
+			productType = "com.apple.product-type.application";
+		};
+		85D4577733793819C30A3F1C = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					902FAC8C165607356FD5008D = { CreatedOnToolsVersion = 16.0; };
+				};
+			};
+			buildConfigurationList = 04AD6910F931C49AEA3E251B;
+			compatibilityVersion = "Xcode 15.0";
+			developmentRegion = "en";
+			hasScannedForEncodings = 0;
+			knownRegions = (en, Base);
+			mainGroup = FFD805D82922F48C9DDC3DD6;
+			productRefGroup = 3BD2F0C4A49BF8ABB4A40425;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (902FAC8C165607356FD5008D);
+		};
+		0E6F88B0A72739DB7056125C = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = "Automatic";
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = "17.0";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.example.MeetUpStudent";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = "5.0";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		4D75A3435BFCB908882729B5 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = "Automatic";
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = "17.0";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.example.MeetUpStudent";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = "5.0";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		459F64A545D7258A360D4FDD = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = "gnu17";
+				IPHONEOS_DEPLOYMENT_TARGET = "17.0";
+				SDKROOT = "iphoneos";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG";
+				SWIFT_VERSION = "5.0";
+			};
+			name = Debug;
+		};
+		2254717B1EF8686CC08C3CAA = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = "gnu17";
+				IPHONEOS_DEPLOYMENT_TARGET = "17.0";
+				SDKROOT = "iphoneos";
+				SWIFT_VERSION = "5.0";
+			};
+			name = Release;
+		};
+		3059456E76553A22E57834E2 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0E6F88B0A72739DB7056125C,
+				4D75A3435BFCB908882729B5,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = "Release";
+		};
+		04AD6910F931C49AEA3E251B = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				459F64A545D7258A360D4FDD,
+				2254717B1EF8686CC08C3CAA,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = "Release";
+		};
+	};
+	rootObject = 85D4577733793819C30A3F1C /* Project object */;
+}
