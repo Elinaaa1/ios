@@ -33,6 +33,12 @@ struct HomeView: View {
                             .background(AppTheme.mainGradient, in: RoundedRectangle(cornerRadius: 18))
                             .foregroundStyle(.white)
                     }
+                    
+                    // accessibility dodatek
+                    .accessibilityLabel("Create new event")
+                    .accessibilityHint("Opens the form for creating a meeting")
+                    .accessibilityAddTraits(.isButton)
+                    
                     Text("Coming up").font(.title2.bold()).foregroundStyle(AppTheme.textPrimary)
                     if store.upcomingMeetings.isEmpty {
                         EmptyStateView(

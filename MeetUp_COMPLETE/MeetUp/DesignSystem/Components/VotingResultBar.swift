@@ -49,5 +49,11 @@ struct VotingResultBar: View {
             RoundedRectangle(cornerRadius: 20)
                 .stroke(isSelected ? AppTheme.pink : color.opacity(0.22), lineWidth: isSelected ? 2 : 1)
         }
+        .accessibilityElement(children: .ignore)
+        .accessibilityLabel(title)
+        .accessibilityValue(
+            String(Int(percentage)) + "percent"
+        )
+        .accessibilityHint("Voting results for this option")
     }
 }

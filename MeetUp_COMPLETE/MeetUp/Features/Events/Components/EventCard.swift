@@ -18,5 +18,13 @@ struct EventCard: View {
             Spacer(minLength: 0)
             Image(systemName: "chevron.right").foregroundStyle(AppTheme.pink)
         }.slayCard()
+            .accessibilityElement(children: .ignore)
+            .accessibilityLabel(meeting.title)
+            .accessibilityValue(
+                "\(meeting.date.formatted(date: .abbreviated, time: .shortened)), "
+                + "\(meeting.location.isEmpty ? "No location" : meeting.location), "
+                + "\(meeting.status.rawValue)"
+)
+            .accessibilityHint("Opens event details")
     }
 }
