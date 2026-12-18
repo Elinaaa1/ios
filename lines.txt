@@ -12,3 +12,28 @@ private let wishes = [
     "New year, new memories!",
     "Your dreams will come true!"
 ]
+
+
+
+Button {
+    wish = wishes.randomElement() ?? "Happy New Year!"
+    showGift = true
+} label: {
+    Label("Christmas Surprise", systemImage: "gift.fill")
+        .font(.headline)
+        .foregroundStyle(AppTheme.textPrimary)
+        .frame(maxWidth: .infinity)
+        .padding()
+        .background(
+            AppTheme.softGradient,
+            in: RoundedRectangle(cornerRadius: 20)
+        )
+}
+.accessibilityLabel("Christmas Surprise")
+.accessibilityHint("Opens a random New Year prediction")
+.alert("🎄 Your Christmas Gift", isPresented: $showGift) {
+    Button("Thank you!") { }
+} message: {
+    Text(wish)
+}
+
