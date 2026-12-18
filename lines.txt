@@ -37,3 +37,37 @@ Button {
     Text(wish)
 }
 
+
+
+.overlay {
+    if !reduceMotion {
+        GeometryReader { geo in
+            ForEach(0..<20, id: \.self) { i in
+                Image(systemName: "snowflake")
+                    .foregroundStyle(
+                        i % 2 == 0 ? AppTheme.pink : AppTheme.lavender
+                    )
+                    .opacity(0.35)
+                    .position(
+                        x: geo.size.width * CGFloat((i * 37) % 100) / 100,
+                        y: falling ? geo.size.height + 20 : -20
+                    )
+                    .animation(
+                        .linear(duration: Double(5 + i % 5))
+                        .repeatForever(autoreverses: false)
+                        .delay(Double(i) * 0.3),
+                        value: falling
+                    )
+            }
+        }
+        .clipped()
+        .allowsHitTesting(false)
+        .accessibilityHidden(true)
+        .onAppear {
+            falling = true
+        }
+        .onDisappear {
+            falling = false
+        }
+    }
+}
