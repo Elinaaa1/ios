@@ -1,0 +1,14 @@
+// MARK: - Christmas Surprise
+@State private var showGift = false
+@State private var wish = ""
+
+private let wishes = [
+    "2027 will be your lucky year!",
+    "A new friendship is waiting for you!",
+    "More parties, less stress!",
+    "Your next adventure is closer than you think!",
+    "Someone will surprise you soon!",
+    "You will pass all your exams!",
+    "New year, new memories!",
+    "Your dreams will come true!"
+]
