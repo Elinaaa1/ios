@@ -1,0 +1,73 @@
+// MARK: - Christmas Surprise
+@State private var showGift = false
+@State private var wish = ""
+
+private let wishes = [
+    "2027 will be your lucky year!",
+    "A new friendship is waiting for you!",
+    "More parties, less stress!",
+    "Your next adventure is closer than you think!",
+    "Someone will surprise you soon!",
+    "You will pass all your exams!",
+    "New year, new memories!",
+    "Your dreams will come true!"
+]
+
+
+
+Button {
+    wish = wishes.randomElement() ?? "Happy New Year!"
+    showGift = true
+} label: {
+    Label("Christmas Surprise", systemImage: "gift.fill")
+        .font(.headline)
+        .foregroundStyle(AppTheme.textPrimary)
+        .frame(maxWidth: .infinity)
+        .padding()
+        .background(
+            AppTheme.softGradient,
+            in: RoundedRectangle(cornerRadius: 20)
+        )
+}
+.accessibilityLabel("Christmas Surprise")
+.accessibilityHint("Opens a random New Year prediction")
+.alert("🎄 Your Christmas Gift", isPresented: $showGift) {
+    Button("Thank you!") { }
+} message: {
+    Text(wish)
+}
+
+
+
+.overlay {
+    if !reduceMotion {
+        GeometryReader { geo in
+            ForEach(0..<20, id: \.self) { i in
+                Image(systemName: "snowflake")
+                    .foregroundStyle(
+                        i % 2 == 0 ? AppTheme.pink : AppTheme.lavender
+                    )
+                    .opacity(0.35)
+                    .position(
+                        x: geo.size.width * CGFloat((i * 37) % 100) / 100,
+                        y: falling ? geo.size.height + 20 : -20
+                    )
+                    .animation(
+                        .linear(duration: Double(5 + i % 5))
+                        .repeatForever(autoreverses: false)
+                        .delay(Double(i) * 0.3),
+                        value: falling
+                    )
+            }
+        }
+        .clipped()
+        .allowsHitTesting(false)
+        .accessibilityHidden(true)
+        .onAppear {
+            falling = true
+        }
+        .onDisappear {
+            falling = false
+        }
+    }
+}
